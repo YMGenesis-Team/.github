@@ -27,7 +27,6 @@
 | :--- | :--- | :--- |
 | **[Genesis-App](https://github.com/YMGenesis-Team/Genesis-App)** | Основное приложение для Windows (`.exe`) и Android (`.apk`) | Tauri v2, Rust, React 19, Tailwind v4, Three.js |
 | **[Genesis-Site](https://github.com/YMGenesis-Team/Genesis-Site)** | Сайт проекта: интерактивное превью, загрузки, changelog и документация аддонов | Astro 5, React 19, Tailwind v4, Three.js |
-| **[Genesis-RoomServer](https://github.com/YMGenesis-Team/Genesis-RoomServer)** | WebSocket-релей для Jam-комнат и бэкенд Genesis Pro | Cloudflare Workers, Durable Objects, D1 |
 
 ---
 
