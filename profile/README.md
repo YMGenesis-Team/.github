@@ -32,8 +32,6 @@
 - **Разработка аддонов:** [Спецификация ADDONS.md](https://github.com/YMGenesis-Team/Genesis-App/blob/main/docs/ADDONS.md) и типы [`genesis-addon.d.ts`](https://github.com/YMGenesis-Team/Genesis-App/blob/main/docs/genesis-addon.d.ts)
 - **Локализация:** [I18N.md](https://github.com/YMGenesis-Team/Genesis-App/blob/main/docs/I18N.md)
 
----
----
 
 ## Отказ от ответственности и лицензия
 
